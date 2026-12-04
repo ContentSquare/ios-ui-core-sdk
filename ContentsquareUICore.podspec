@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
     s.name = 'ContentsquareUICore'
-    s.version = '0.3.0'
+    s.version = '0.4.0-alpha.2'
     s.summary = 'Contentsquare shared libraries for UIKit and SwiftUI'
     s.homepage = 'https://docs.contentsquare.com/ios'
     s.author = { 'Contentsquare' => 'contact@contentsquare.com' }

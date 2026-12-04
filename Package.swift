@@ -26,8 +26,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "ContentsquareUICore",
-            url: "https://github.com/contentsquare/ios-ui-core-sdk/releases/download/0.3.0/package.zip",
-            checksum: "026e7f6aa09c3dcce9a375a3b48d1252210ae06ffc01417a6b275b2713052528"
+            url: "https://github.com/contentsquare/ios-ui-core-sdk/releases/download/0.4.0-alpha.2/package.zip",
+            checksum: "c9f4b1f1659b7d7b137e8bdd9be743311a09e15ff993cbd3e1c4c834b0029c24"
     )
     ],
     swiftLanguageVersions: [.v5]
