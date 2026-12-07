@@ -1,11 +1,11 @@
 Pod::Spec.new do |s|
     s.name = 'ContentsquareUICore'
-    s.version = '0.3.0'
+    s.version = '0.3.1'
     s.summary = 'Contentsquare shared libraries for UIKit and SwiftUI'
     s.homepage = 'https://docs.contentsquare.com/ios'
     s.author = { 'Contentsquare' => 'contact@contentsquare.com' }
 
-    s.source = { :http => "https://github.com/contentsquare/ios-ui-core-sdk/releases/download/#{s.version}/package.zip", :type => 'zip' }
+    s.source = { :http => "https://github.com/contentsquare/ios-ui-core-sdk/releases/download/#{s.version}/package.zip", :type => 'zip', :sha256 => 'ec9ba2948792542e10223ad981ca1d800501433e83b6f7af271cd40122a653f4' }
 
     s.license = { :type => 'COMMERCIAL', :text => <<-LICENSE
                     The Content Square iOS SDK License 1.0
